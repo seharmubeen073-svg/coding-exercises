@@ -1,0 +1,12 @@
+#task9
+votes = ("A", "B", "A", "C", "A", "B" )
+#count the number of votes for each candidate and print the result
+count_A = votes.count("A")
+count_B = votes.count("B")  
+count_C = votes.count("C")
+print("Votes for A:", count_A)
+print("Votes for B:", count_B)
+print("Votes for C:", count_C)  
+#find the position of the first "C" in the tuple and print it
+position_C = votes.index("C")
+print("Position of first C:", position_C)

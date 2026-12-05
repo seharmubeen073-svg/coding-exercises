@@ -1,0 +1,5 @@
+#task6
+r = [1, 2, 3, 4, 5]
+#use slicing for to move the first two elements to the end of the list
+r = r[2:] + r[:2]
+print(r)

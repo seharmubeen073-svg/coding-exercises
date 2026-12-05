@@ -1,0 +1,8 @@
+#task1
+cities = ["Lahore", "Karachi", "Multan", "Quetta", "Peshawar"]
+#print the first city in the list
+#print the last city in the list
+#print te middle three cities in the list
+#printthe whole list reverse order
+print(cities[0], cities[-1], cities[1:4], cities[::-1])
+

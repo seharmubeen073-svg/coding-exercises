@@ -1,0 +1,7 @@
+#task3
+items = ["bread", "milk", "eggs"]
+items.append("rice")
+items.insert(1, "sugar")
+items.remove("milk")
+print(items.pop())
+print(items)

@@ -1,0 +1,8 @@
+#task2
+marks = [78, 92, 65, 88, 54]
+#print total, average, highest, lowest,and above marks from 70 by using loop
+print("Total marks:", sum(marks))
+print("Average marks:", sum(marks)/len(marks))
+print("Highest marks:", max(marks))
+print("Lowest marks:", min(marks))
+print("Marks above 70:", [mark for mark in marks if mark > 70])

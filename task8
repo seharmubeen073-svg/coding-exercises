@@ -1,0 +1,13 @@
+#task8
+students = ("BSIT-12", "Sara", 88)
+roll_no, name, marks = students
+#unpacking tuple and print each with f-string
+print(f"Roll No: {roll_no}, Name: {name}, Marks: {marks}")
+#this will give error because tuple is immutable and we cannot change the value of a tuple
+#TypeError: 'tuple' object does not support item assignment
+#student[2] = 95
+#convert tuple to list and change the value of marks and convert it back to tuple
+students = list(students)
+students[2] = 95
+students = tuple(students)
+print(students)
